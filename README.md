@@ -1,3 +1,60 @@
+# Cata-app 💬
+
+**Cata-app** adalah platform diskusi berbasis web yang terinspirasi dari fungsionalitas pesan instan (WhatsApp). Proyek ini merupakan proyek pertama saya yang dibangun menggunakan framework **Laravel**.
+
+## 🚀 Tentang Proyek
+Aplikasi ini dirancang sebagai sarana belajar untuk mengimplementasikan sistem autentikasi, manajemen database, dan *user role* dalam lingkungan pengembangan web modern. Meskipun masih dalam tahap pengembangan dan memiliki banyak kekurangan dibandingkan aplikasi chat populer, proyek ini adalah langkah awal saya dalam menguasai Laravel.
+
+### Fitur Utama:
+* **Sistem Diskusi:** Ruang untuk berinteraksi antar pengguna (konsep pesan/diskusi).
+* **Multi-Role Access:** * **Admin:** Memiliki akses khusus untuk manajemen sistem.
+    * **User:** Pengguna umum yang mendaftar melalui sistem registrasi.
+* **Autentikasi:** Sistem Login dan Registrasi yang aman untuk setiap pengguna baru.
+
+### Tech Stack:
+* **Backend:** Laravel (PHP)
+* **Frontend:** Blade Templating & Tailwind CSS
+* **Database:** MySQL
+* **Build Tool:** Vite
+
+## 🛠️ Cara Menjalankan Proyek di Lokal
+
+1.  **Clone repositori:**
+    ```bash
+    git clone [https://github.com/LeniComelll-coder/Cata-app.git](https://github.com/LeniComelll-coder/Cata-app.git)
+    cd Cata-app
+    ```
+
+2.  **Instalasi dependensi:**
+    ```bash
+    composer install
+    npm install && npm run dev
+    ```
+
+3.  **Setup Environment:**
+    ```bash
+    cp .env.example .env
+    php artisan key:generate
+    ```
+    *Sesuaikan konfigurasi database di file `.env`.*
+
+4.  **Migrasi Database:**
+    ```bash
+    php artisan migrate
+    ```
+
+5.  **Jalankan Server:**
+    ```bash
+    php artisan serve
+    ```
+
+## ✍️ Catatan Penulis
+"Project pertama kali bangettt, plus pertama kali pakai Laravel. Niatnya pengen buat kayak WhatsApp, meski belum mirip 100% dan masih banyak minusnya, tapi saya bangga bisa menyelesaikan sistem diskusi dengan 2 role ini. Semangat belajar!" — **Leni Wahyuni**
+
+---
+Dibuat dengan ❤️ oleh [LeniComelll-coder](https://github.com/LeniComelll-coder)
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
